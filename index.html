@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>科技感轉盤抽獎</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 開場動畫 -->
+  <div id="intro">
+    <h1>LUCKY SPIN SYSTEM</h1>
+    <p>Probability Engine Initializing...</p>
+    <div class="scanline"></div>
+  </div>
+
+  <!-- 主系統 -->
+  <div id="app" class="hidden">
+
+    <div class="panel">
+      <textarea id="itemsInput" placeholder="每行一個抽獎項目"></textarea>
+      <button id="generate">產生轉盤</button>
+    </div>
+
+    <!-- 轉盤 + 控制區 -->
+    <div id="wheel-and-controls">
+      <div class="wheel-container">
+        <canvas id="wheel" width="400" height="400"></canvas>
+        <div id="pointer">▼</div>
+      </div>
+
+      <div class="controls">
+        <button id="spin">開始抽獎</button>
+        <div id="result" class="hidden"></div>
+      </div>
+    </div>
+
+    <!-- 粒子畫布 -->
+    <canvas id="particles"></canvas>
+
+    <!-- 音效 -->
+    <audio id="winSound" src="https://freesound.org/data/previews/524/524457_11996359-lq.mp3"></audio>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
